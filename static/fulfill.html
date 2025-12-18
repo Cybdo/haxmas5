@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="./fulfill.js" defer></script>
+        <link rel="stylesheet" href="./styles.css">
+    </head>
+    <body>
+        <div class="content">
+            <h1>Welcome, Santa's elves!</h1>
+            <img src="https://media.istockphoto.com/id/1212960668/photo/young-handsome-man-with-beard-wearing-casual-sweater-and-glasses-over-blue-background-waiving.jpg?s=612x612&w=0&k=20&c=zpspQj4o1njyGTd1kZxitVBzBivD6TPGuUC3PeiFOtM=">
+            <p>Tracking gifts since 2025</p>
+
+            <form id="fulfillForm">
+                <label for="id">id: </label>
+                <input id="id" type="text" name="id" required>
+                <br>
+                <label for="fulfilled">Fulfilled?: </label>
+                <input id="fulfilled" type="checkbox" name="fulfilled" required>
+                <br>
+                <input type="submit" value="Submit!">
+            </form>
+
+            <div id="gifts"></div>
+            
+        </div>
+
+        
+
+    </body>
+</html>

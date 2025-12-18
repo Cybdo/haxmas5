@@ -1,0 +1,96 @@
+:root {
+    --bg: #16a34a;
+     --text: #1f2a37;
+    --border: #e5e7eb;
+    --primary:#f7f9fc;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Roboto, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+}
+
+.content {
+    text-align: center;
+    max-width: 740px;
+    margin: 48px auto;
+    padding: 24px 24px 32px;
+    border-radius: 14px;
+}
+
+.content h1 {
+    margin: 0 0 8px;
+
+}
+
+.content p { 
+    margin: 0 0 16px; 
+}
+
+.content img {
+    height: 72px;
+    width: auto;
+    margin: 8px auto 16px;
+}
+
+form { 
+    margin-top: 10px; 
+    margin-right: 10px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    font-weight: 600;
+    margin: 10px 0 6px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus,
+input[type="number"]:focus {
+    border-color: #93c5fd;
+}
+
+
+
+input[type="submit"],
+button {
+    border: none;
+    background: var(--primary);
+    color: var(--text);
+    font-weight: 600;
+    border-radius: 999px;
+    padding: 10px 16px;
+    margin-top: 12px;
+}
+
+
+
+
+#gifts {
+    margin-top: 18px;
+}
+
+#gifts p {
+    margin: 8px 0;
+    padding: 10px 12px;
+    background: #f9fafb;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+
